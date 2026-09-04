@@ -35,7 +35,6 @@ in
       inputs.zig.packages.${system}."0.16.0"
       inputs.awww.packages.${system}.awww
       inputs.waybar.packages.${system}.waybar
-      inputs.zls.packages.${system}.zls
       samply
       gimp
       xxd

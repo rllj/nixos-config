@@ -12,10 +12,10 @@
       url = "github:mitchellh/zig-overlay";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    zls = {
-      url = "github:zigtools/zls/0.16.0";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
+    # zls = {
+    #   url = "github:zigtools/zls/0.16.0";
+    #   inputs.nixpkgs.follows = "nixpkgs";
+    # };
     firefox = {
       url = "github:nix-community/flake-firefox-nightly";
       inputs.nixpkgs.follows = "nixpkgs";
