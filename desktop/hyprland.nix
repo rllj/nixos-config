@@ -7,17 +7,12 @@ let
   inherit (pkgs.stdenv.hostPlatform) system;
 in
 {
-  programs.hyprland = {
-    enable = true;
-    package = inputs.hyprland.packages."${system}".hyprland;
-    portalPackage = inputs.hyprland.packages.${system}.xdg-desktop-portal-hyprland;
-  };
+  programs.sway.enable = true;
   environment.systemPackages = with pkgs; [
     wl-clipboard
     dunst
     libnotify
     xdg-desktop-portal-hyprland
-    hyprshot
   ];
 
   services.xserver.displayManager.lightdm.enable = false;
