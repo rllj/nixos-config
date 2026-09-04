@@ -2,7 +2,7 @@
   wayland.windowManager.hyprland = {
     enable = true;
     settings = {
-      monitor = "DP-1,1920x1080@120,0x0,1";
+      monitor = "DP-3,1920x1080@120,0x0,1";
 
       "$terminal" = "ghostty";
       "$fileManager" = "dolphin";

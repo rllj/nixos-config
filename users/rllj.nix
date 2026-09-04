@@ -32,10 +32,10 @@ in
       rust-analyzer
       inputs.neovim-nightly-overlay.packages.${system}.default
       inputs.firefox.packages.${system}.firefox-nightly-bin
-      inputs.zig.packages.${system}.master
+      inputs.zig.packages.${system}."0.16.0"
       inputs.awww.packages.${system}.awww
       inputs.waybar.packages.${system}.waybar
-      inputs.zls.packages.${system}.zls # master
+      inputs.zls.packages.${system}.zls
       samply
       gimp
       xxd
