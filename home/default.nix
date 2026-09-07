@@ -2,6 +2,7 @@
 {
   imports = [
     ./waybar.nix
+    ./sway.nix
   ];
 
   home.username = "rllj";

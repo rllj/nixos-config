@@ -7,6 +7,7 @@ let
   inherit (pkgs.stdenv.hostPlatform) system;
 in
 {
+  security.polkit.enable = true;
   programs.sway.enable = true;
   environment.systemPackages = with pkgs; [
     wl-clipboard
