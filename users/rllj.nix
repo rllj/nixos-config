@@ -46,6 +46,7 @@ in
       cloc
       feh
       rofi
+      sway-contrib.grimshot
     ];
   };
 }

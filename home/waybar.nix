@@ -31,7 +31,7 @@
         margin: 4px 2px;
       }
 
-      #workspaces button.active {
+      #workspaces button.focused {
         background-color: #98971a;
         color: #282828;
       }
@@ -112,8 +112,8 @@
         spacing = 0;
 
         modules-left = [
-          "hyprland/workspaces"
-          "hyprland/window"
+          "sway/workspaces"
+          "sway/window"
         ];
         modules-center = [
           "clock"
@@ -125,13 +125,13 @@
           "tray"
         ];
 
-        "hyprland/workspaces" = {
+        "sway/workspaces" = {
           format = "{name}";
           active-only = false;
           on-click = "activate";
         };
 
-        "hyprland/window" = {
+        "sway/window" = {
           max-length = 50;
           separate-outputs = true;
         };

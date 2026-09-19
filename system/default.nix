@@ -12,4 +12,8 @@
     options = "--delete-older-than 30d";
   };
   nix.settings.auto-optimise-store = true;
+  swapDevices = [ {
+    device = "/swapfile";
+    size = 16*1024;
+  } ];
 }

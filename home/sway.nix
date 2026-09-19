@@ -4,6 +4,7 @@
     enable = true;
     package = null;
     wrapperFeatures.gtk = true; 
-    extraConfig = lib.fileContents ../../.config/sway/config;
+    config = null;
+    extraConfig = lib.fileContents ./sway.config;
   };
 }
