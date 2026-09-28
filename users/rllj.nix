@@ -33,6 +33,7 @@ in
       inputs.neovim-nightly-overlay.packages.${system}.default
       inputs.firefox.packages.${system}.firefox-nightly-bin
       inputs.zig.packages.${system}."0.16.0"
+      inputs.zls.packages.${system}.default
       inputs.awww.packages.${system}.awww
       inputs.waybar.packages.${system}.waybar
       samply
