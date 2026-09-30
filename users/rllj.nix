@@ -48,6 +48,7 @@ in
       feh
       rofi
       sway-contrib.grimshot
+      inputs.xmcl.packages."${system}".default
     ];
   };
 }

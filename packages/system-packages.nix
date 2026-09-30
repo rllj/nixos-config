@@ -24,5 +24,6 @@
     wl-clipboard
     unzip
     jdk21
+    prismlauncher
   ];
 }
