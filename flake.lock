@@ -262,6 +262,7 @@
         "neovim-nightly-overlay": "neovim-nightly-overlay",
         "nixpkgs": "nixpkgs",
         "waybar": "waybar",
+        "xmcl": "xmcl",
         "zig": "zig",
         "zls": "zls"
       }
@@ -336,6 +337,26 @@
       "original": {
         "owner": "Alexays",
         "repo": "Waybar",
+        "type": "github"
+      }
+    },
+    "xmcl": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1789471676,
+        "narHash": "sha256-264t8Dka2T41ZbeApJDCdy6b6cl9bp5K//ODCVnGJ+4=",
+        "owner": "x45iq",
+        "repo": "xmcl-nix",
+        "rev": "be85519c8017628b9f882d7ea673a1acfc9fa753",
+        "type": "github"
+      },
+      "original": {
+        "owner": "x45iq",
+        "repo": "xmcl-nix",
         "type": "github"
       }
     },
